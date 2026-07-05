@@ -1,0 +1,19 @@
+{
+  "name": "claude-swarm",
+  "owner": {
+    "name": "Yossi Yadgar",
+    "email": "yadgar360@gmail.com"
+  },
+  "metadata": {
+    "description": "Marketplace for the claude-swarm plugin"
+  },
+  "plugins": [
+    {
+      "name": "claude-swarm",
+      "source": "./",
+      "description": "Run multiple Claude Code worker agents in parallel tmux panes under a master orchestrator, with per-worker model assignment and an in-process fallback mode.",
+      "category": "workflow",
+      "tags": ["tmux", "swarm", "parallel", "multi-agent"]
+    }
+  ]
+}

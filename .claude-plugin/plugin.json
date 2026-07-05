@@ -1,0 +1,12 @@
+{
+  "name": "claude-swarm",
+  "version": "0.1.0",
+  "description": "Run multiple Claude Code worker agents in parallel tmux panes inside one terminal window, orchestrated by a master agent. Auto-detects and installs dependencies, assigns a model to each worker by task size, and falls back to in-process background workers when tmux is unavailable.",
+  "author": {
+    "name": "Yossi Yadgar",
+    "url": "https://github.com/YossiYad"
+  },
+  "repository": "https://github.com/YossiYad/claude-swarm",
+  "license": "MIT",
+  "keywords": ["tmux", "swarm", "parallel", "agents", "orchestration", "multi-agent"]
+}
